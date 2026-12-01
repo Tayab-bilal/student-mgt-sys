@@ -1,39 +1,39 @@
 # EduTrack — Student Management System
 
-Core PHP aur MySQL par bana school management admin panel. Is project mein admin, teacher aur parent portals, student records, classes, attendance, grades aur fee management shamil hain.
+A school management admin panel built with Core PHP and MySQL. It includes admin, teacher, and parent portals, student records, classes, attendance, grades, and fee management.
 
 ## Features
 
-- Admin, teacher aur parent login
-- Student, teacher, parent aur class management
-- Class ke saath teacher assignment aur student enrollment
-- Attendance, grades aur fees
-- Responsive dashboard, sidebar aur navigation
+- Admin, teacher, and parent login
+- Student, teacher, parent, and class management
+- Teacher assignments to classes and student enrollment
+- Attendance, grades, and fee management
+- Responsive dashboard, sidebar, and navigation
 
 ## Requirements
 
-- XAMPP ya doosra PHP/MySQL environment
-- PHP 7.4+ aur MySQL/MariaDB
-- Bootstrap, Bootstrap Icons aur Chart.js ke liye internet connection
+- XAMPP or another PHP/MySQL environment
+- PHP 7.4+ and MySQL/MariaDB
+- Internet access for Bootstrap, Bootstrap Icons, and Chart.js
 
 ## Local setup
 
-1. Project ko `C:\xampp\htdocs\student-management` mein rakhein.
-2. XAMPP se Apache aur MySQL start karein.
-3. `student_management` naam ka database banayein.
-4. `config.php` mein database host, username, password aur database name check karein.
-5. **Core database tables**—jaise `admins`, `students`, `teachers`, `parents`, `classes` aur `teachers_classes`—database mein maujood hone chahiye. Project mein in tamam core tables ka schema shamil nahi hai.
-6. Agar attendance, grades aur fees ke module tables abhi maujood nahi, to `database/school_modules.sql` phpMyAdmin se import karein.
-7. Browser mein kholein:
+1. Place the project in `C:\xampp\htdocs\student-management`.
+2. Start Apache and MySQL in XAMPP.
+3. Create a database named `student_management`.
+4. Check the database host, username, password, and database name in `config.php`.
+5. The core tables—such as `admins`, `students`, `teachers`, `parents`, `classes`, and `teachers_classes`—must already exist. This project does not include the schema for all core tables.
+6. If the attendance, grades, and fees tables do not exist yet, import `database/school_modules.sql` using phpMyAdmin.
+7. Open:
 
    `http://localhost/student-management/login.php`
 
 ## Accounts
 
-- Admin login ke liye database ke `admins` table mein pehle se maujood account use karein. Default email ya password diya nahi gaya.
-- Admin, Add/Edit Teacher aur Add/Edit Parent pages se teacher aur parent portal credentials set ya reset kar sakta hai.
-- Password database mein hashed form mein store hota hai.
+- Sign in as admin using an existing account in the `admins` table. No default email or password is provided.
+- Admins can set or reset teacher and parent portal credentials from the Add/Edit Teacher and Add/Edit Parent pages.
+- Passwords are stored as hashes in the database.
 
 ## Important
 
-`config.php` mein local database settings hain. Production ya shared hosting par deploy karne se pehle apne environment ke mutabiq settings update karein. Uploaded images `uploads/` folder mein save hoti hain.
+`config.php` contains local database settings. Update them for your environment before deploying to shared hosting or production. Uploaded images are stored in the `uploads/` folder.
